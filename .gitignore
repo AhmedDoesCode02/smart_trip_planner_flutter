@@ -1,0 +1,82 @@
+# ====================================
+# Flutter & Dart
+# ====================================
+
+# Generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Build outputs
+build/
+android/app/debug
+android/app/profile
+android/app/release
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/ServiceDefinitions.json
+*.aab
+*.apk
+*.ipa
+
+# Symbolication & obfuscation files
+app.*.symbols
+app.*.map.json
+
+# ====================================
+# IDE & Editor Files
+# ====================================
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VSCode (comment out if you want to commit settings)
+.vscode/
+
+# ====================================
+# OS-Specific Files
+# ====================================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*.swp
+
+# ====================================
+# Miscellaneous
+# ====================================
+
+*.class
+*.log
+*.pyc
+*.swp
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ====================================
+# Platform-Specific (Optional)
+# ====================================
+
+# macOS / Linux / Windows build folders
+macos/Flutter/ephemeral/
+windows/Flutter/ephemeral/
+linux/Flutter/ephemeral/
